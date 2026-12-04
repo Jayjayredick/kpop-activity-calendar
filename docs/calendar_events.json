@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T06:44:03.231238+09:00",
+  "generatedAt": "2026-12-04T20:12:15.508708+09:00",
   "timezone": "Asia/Seoul",
   "rangeStart": "2026-11-20",
   "rangeEndInclusive": "2027-03-04",
   "rangeEndExclusive": "2027-03-05",
   "eventCount": 0,
-  "pendingCount": 576,
+  "pendingCount": 579,
   "repository": "jayjayredick/kpop-activity-calendar",
   "events": []
 }
