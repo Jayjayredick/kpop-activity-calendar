@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T12:27:41.146196+09:00",
+  "generatedAt": "2026-12-23T11:49:13.963587+09:00",
   "timezone": "Asia/Seoul",
   "repository": "jayjayredick/kpop-activity-calendar",
-  "pendingCount": 666,
+  "pendingCount": 667,
   "items": [
     {
       "candidateId": "6061da9302edca56b9532d38",
@@ -9513,6 +9513,36 @@
       "clippedText": "그룹 소녀시대 겸 가수 태연이 새해에 일곱 번째 단독 콘서트를 연다. 18일 소속사 SM엔터테인먼트에 따르면 태연은 오는 2027년 1월 15~17일 사흘간 서울 올림픽공원 KSPO 돔에서 '태연 콘서트 - 플라이 인 서울(F....",
       "firstSeen": "2026-11-19T12:46:29.525253+09:00",
       "lastSeen": "2026-11-19T12:46:29.525253+09:00"
+    },
+    {
+      "candidateId": "90862b5d1c50ade469e77614",
+      "eventKey": "ee456907ee6ea6bb54531b8e",
+      "company": "JYP",
+      "label": "4세대 그룹",
+      "artistId": "stray_kids",
+      "artist": "Stray Kids",
+      "activityType": "COMEBACK",
+      "activityLabel": "컴백",
+      "eventName": "리노, 입대 전 첫 솔로 앨범 발매",
+      "eventStartDate": "2027-01-19",
+      "eventEndDate": "2027-01-19",
+      "eventDates": "2027-01-19",
+      "dateConfidence": "HIGH",
+      "dateEvidence": "1월 19일",
+      "dateSource": "TITLE",
+      "dateConflict": "N",
+      "cities": "",
+      "venues": "",
+      "articleTitle": "스트레이 키즈 리노, 입대 전 첫 솔로 앨범 발매...내년 1월 19일 'KNOW' 공...",
+      "publishedAt": "2026-12-23T10:54:00+09:00",
+      "score": "66",
+      "reviewReason": "MANUAL_APPROVAL_REQUIRED",
+      "primaryUrl": "https://www.mhns.co.kr/news/articleView.html?idxno=773607",
+      "naverUrl": "https://www.mhns.co.kr/news/articleView.html?idxno=773607",
+      "supportingArticleCount": "1",
+      "clippedText": "그룹 스트레이 키즈(Stray Kids) 리노가 병역 의무 이행을 앞두고 첫 솔로 앨범을 선보인다. 소속사 JYP엔터테인먼트는 리노가 오는 2027년 1월 19일 첫 스페셜 솔로 앨범 '노'(KNOW)를 발매한다고 밝혔다....",
+      "firstSeen": "2026-12-23T11:49:13.963587+09:00",
+      "lastSeen": "2026-12-23T11:49:13.963587+09:00"
     },
     {
       "candidateId": "39c9717fd6dfffe6a2ac02fa",
